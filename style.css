@@ -1,0 +1,93 @@
+:root {
+    --primary: #0d1b2a;
+    --accent: #e63946;
+    --bg: #f4f6f8;
+    --card-bg: #ffffff;
+    --text: #333;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    padding-bottom: 50px;
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+h1 { margin: 0; font-size: 1.2rem; }
+
+.badge {
+    background: #333;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+main { padding: 1rem; max-width: 600px; margin: 0 auto; }
+
+.card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+h2 { margin: 0; font-size: 1rem; }
+
+textarea {
+    width: 100%;
+    height: 80px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 8px;
+    box-sizing: border-box;
+    font-size: 16px; /* スマホでのズーム防止 */
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.clear-btn {
+    background: #eee;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.danger-btn { background: var(--accent); color: white; border: none; padding: 8px 16px; border-radius: 4px; }
+.danger-btn-outline { background: transparent; border: 1px solid var(--accent); color: var(--accent); padding: 8px 16px; border-radius: 4px; }
+
+.table-container { overflow-x: auto; margin-top: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { border-bottom: 1px solid #eee; padding: 8px; text-align: center; }
+th { background: #f9f9f9; }
+
+.result-info { font-size: 0.9rem; line-height: 1.6; }
+.error-msg { color: var(--accent); font-weight: bold; margin-top: 10px; padding: 10px; background: #ffeaea; border-radius: 4px; word-break: break-all; }
+.control-panel { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin-top: 10px; }

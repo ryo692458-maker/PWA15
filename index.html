@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>競輪AI KAI-X</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#0d1b2a">
+</head>
+<body>
+
+    <header>
+        <h1>競輪AI KAI-X <span class="badge">Ver 2.1</span></h1>
+    </header>
+
+    <main>
+        <section class="card">
+            <div class="card-header">
+                <h2>① netkeirin (AI指数/結果)</h2>
+                <button class="clear-btn" onclick="document.getElementById('input1').value=''">クリア</button>
+            </div>
+            <textarea id="input1" placeholder="netkeirinのテキストを貼り付け..."></textarea>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>② 楽天Kドリームス (並び/詳細)</h2>
+                <button class="clear-btn" onclick="document.getElementById('input2').value=''">クリア</button>
+            </div>
+            <textarea id="input2" placeholder="楽天Kドリームスのテキストを貼り付け..."></textarea>
+        </section>
+
+        <div class="action-area">
+            <button id="analyze-btn" class="primary-btn">解析実行</button>
+        </div>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>③ 統合データ解析</h2>
+                <span id="status-badge" class="badge">待機中</span>
+            </div>
+            
+            <div id="result-meta" class="result-info">
+                </div>
+
+            <div class="table-container">
+                <table id="result-table">
+                    <thead>
+                        <tr>
+                            <th>車</th>
+                            <th>選手名</th>
+                            <th>指数</th>
+                            <th>勝率</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td colspan="4">データなし</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="error-msg" id="error-display" style="display:none;"></div>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>学習システム</h2>
+                <span class="badge data-count">データ数: <span id="data-count">0</span></span>
+            </div>
+            <div class="control-panel">
+                <select id="delete-target">
+                    <option value="">削除対象を選択...</option>
+                    <option value="last">直前のデータ</option>
+                </select>
+                <div class="btn-group">
+                    <button id="btn-delete-one" class="danger-btn">削除</button>
+                    <button id="btn-delete-all" class="danger-btn-outline">全削除</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
